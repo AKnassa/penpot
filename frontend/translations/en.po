@@ -5064,10 +5064,6 @@ msgstr "Select items using this style"
 msgid "shortcut-section.basics"
 msgstr "Basics"
 
-#: src/app/main/ui/shortcuts.cljs
-msgid "shortcut-section.path"
-msgstr "Path edition"
-
 #: src/app/main/ui/workspace/sidebar/shortcuts.cljs:418
 msgid "shortcut-section.dashboard"
 msgstr "Dashboard"
@@ -5084,10 +5080,6 @@ msgstr "Workspace"
 #: src/app/main/ui/workspace/sidebar/shortcuts.cljs:58
 msgid "shortcut-subsection.alignment"
 msgstr "Alignment"
-
-#: src/app/main/ui/workspace/sidebar/shortcuts.cljs:59
-msgid "shortcut-subsection.edit"
-msgstr "Edit"
 
 #: src/app/main/ui/workspace/sidebar/shortcuts.cljs:60
 msgid "shortcut-subsection.generic"
